@@ -1,4 +1,4 @@
-3/4/20
+# 3/4/20
 
 I've begun the idea-generating phase. With my understanding of what Quake is on both a thematic and gameplay level, I've mostly begun to come up with mental images that reflect what the game has to offer. One of the most prominent themes in Quake is that of Lovecraftian horror, and that entails multiple levels of reality. Concurrently, a long-running theme of Quake multiplayer is speed and moving in a sort of cyclical, arena-like manner. So, why not combine the two?
 
