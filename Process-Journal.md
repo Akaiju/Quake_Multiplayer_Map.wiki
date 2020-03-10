@@ -8,3 +8,11 @@ My tentative title for the map is "Layered Reality", and I'm leaning into the ma
 
 I made a general layout sketch of what I envision the level being. I toyed briefly with the idea of having an underground tunnel system in the alien reality, but concluded that might make the level too cluttered and spread out conflict possibilities too much. I removed it and focused solely on creating simple, yet diversified, battlefields. It is tentative, though, so I might change things further down the line...
 [Check it out over here.](https://github.com/Akaiju/Quake_Multiplayer_Map/wiki/2D-Top-Down-Map)
+
+# 3/8/20
+
+After much trial and error, I came to realize some of the finer details of the Layered Reality map were a bit beyond me at present. As such, I've gone back to the drawing board to refine my ideas. I don't want to sacrifice the core ideal of the map, but some things need to change to make it achievable for someone at my skillset in the editor. 
+
+# 3/9/20
+
+I've finally come to a consensus with a map I feel is achievable without abandoning the endless combat loop I had envisioned. In both a literal and gameplay sense. I've committed to a hardcore arena-styled loop design on two divided levels, with teleporters in the works to connect the two levels. The lower level is the "default", our reality styled in a militaristic manner. The upper level is the outer reality, with similar geometry but more otherworldly elements and various added bits to make it a different combat experience. I'm editing the sketch and greyboxing at this very moment, and so far this is much more enjoyable than my last idea.
