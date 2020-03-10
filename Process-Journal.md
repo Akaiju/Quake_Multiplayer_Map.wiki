@@ -17,6 +17,5 @@ After much trial and error, I came to realize some of the finer details of the L
 
 I've finally come to a consensus with a map I feel is achievable without abandoning the endless combat loop I had envisioned. In both a literal and gameplay sense. I've committed to a hardcore arena-styled loop design on two divided levels, with teleporters in the works to connect the two levels. The lower level is the "default", our reality styled in a militaristic manner. The upper level is the outer reality, with similar geometry but more otherworldly elements and various added bits to make it a different combat experience. I'm editing the sketch and greyboxing at this very moment, and so far this is much more enjoyable than my last idea.
 ### EDIT:
-Finished greyboxing the first level of the map. Super stripped-back arena layout for constant combat and running. Teleporters... are a work in progress. Second level **ALSO** a work in progress. More tomorrow!!
-![](https://imgur.com/gallery/07Srf39)
+Finished greyboxing the first level of the map. Super stripped-back arena layout for constant combat and running. Teleporters... are a work in progress. Second level **ALSO** a work in progress. More tomorrow! ![](https://imgur.com/07Srf39)
 
