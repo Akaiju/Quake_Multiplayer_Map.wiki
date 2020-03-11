@@ -24,7 +24,12 @@ Finished greyboxing the first level of the map. Super stripped-back arena layout
 
 More changes to the structure! After sleeping on it, I'm adding some much-needed asymmetry to the "default" reality to break things up. AND as I write this, I came up with a concept to make the additional "square room" into the outer reality. Not sure if I'm going to go through with that but it's an idea to hold on to. So, today, I'm adding the "box room" and will likely finish greyboxing altogether... excluding pick-ups for now. I already have a general idea of where they'll go but for now I'm just focused on layout. Off I go.
 ### EDIT:
-Greyboxing... mostly done! I have some things I want to go back and touch up, but for now this is the accepted layout! Before playtesting, but we're at least somewhat ready to show it off!
+Greyboxing... mostly done! I have some things I want to go back and touch up, but for now this is the accepted layout! Before playtesting anyway, but we're at least somewhat ready to show it off!
 ![](https://i.imgur.com/kVV75ui.png)
 ![](https://i.imgur.com/xceA4Zi.png)
 ![](https://i.imgur.com/x2qiZJA.png)
+
+#3/11/20
+
+Tried to add teleporters... found out I couldn't exactly figure it out. To avoid complications before playtesting, I went in and added some quick ramps that lead from the lower reality to the upper reality. It's rough and a bit cluttered but it serves its purpose. Heck, might end up foregoing teleporters for the ramps because it feels more thematically appropriate in a weird way: players aren't jumping from one reality to the next, instead they're literally taking the initiative to walk the threshold. I dunno, sounds cool to me.
+![](https://i.imgur.com/oZhfdao.png)
