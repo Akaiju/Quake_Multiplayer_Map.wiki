@@ -23,3 +23,8 @@ Finished greyboxing the first level of the map. Super stripped-back arena layout
 # 3/10/20
 
 More changes to the structure! After sleeping on it, I'm adding some much-needed asymmetry to the "default" reality to break things up. AND as I write this, I came up with a concept to make the additional "square room" into the outer reality. Not sure if I'm going to go through with that but it's an idea to hold on to. So, today, I'm adding the "box room" and will likely finish greyboxing altogether... excluding pick-ups for now. I already have a general idea of where they'll go but for now I'm just focused on layout. Off I go.
+### EDIT:
+Greyboxing... mostly done! I have some things I want to go back and touch up, but for now this is the accepted layout! Before playtesting, but we're at least somewhat ready to show it off!
+![](https://i.imgur.com/kVV75ui.png)
+![](https://i.imgur.com/xceA4Zi.png)
+![](https://i.imgur.com/x2qiZJA.png)
