@@ -15,7 +15,11 @@ After much trial and error, I came to realize some of the finer details of the L
 
 # 3/9/20
 
-I've finally come to a consensus with a map I feel is achievable without abandoning the endless combat loop I had envisioned. In both a literal and gameplay sense. I've committed to a hardcore arena-styled loop design on two divided levels, with teleporters in the works to connect the two levels. The lower level is the "default", our reality styled in a militaristic manner. The upper level is the outer reality, with similar geometry but more otherworldly elements and various added bits to make it a different combat experience. I'm editing the sketch and greyboxing at this very moment, and so far this is much more enjoyable than my last idea.
+I've finally come to a consensus with a map I feel is achievable without abandoning the endless combat loop I had envisioned. In both a literal and gameplay sense. I've committed to a hardcore arena-styled loop design on two divided levels, with teleporters in the works to connect the two levels. The lower tier is the "default", our reality styled in a militaristic manner. The upper tier is the outer reality, with similar geometry but more otherworldly elements and various added bits to make it a different combat experience. I'm editing the sketch and greyboxing at this very moment, and so far this is much more enjoyable than my last idea.
 ### EDIT:
 Finished greyboxing the first level of the map. Super stripped-back arena layout for constant combat and running. Teleporters... are a work in progress. Second level **ALSO** a work in progress. More tomorrow! 
 ![Check it out!?](https://i.imgur.com/07Srf39.png)
+
+# 3/10/20
+
+More changes to the structure! After sleeping on it, I'm adding some much-needed asymmetry to the "default" reality to break things up. AND as I write this, I came up with a concept to make the additional "square room" into the outer reality. Not sure if I'm going to go through with that but it's an idea to hold on to. So, today, I'm adding the "box room" and will likely finish greyboxing altogether... excluding pick-ups for now. I already have a general idea of where they'll go but for now I'm just focused on layout. Off I go.
