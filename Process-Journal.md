@@ -33,3 +33,7 @@ Greyboxing... mostly done! I have some things I want to go back and touch up, bu
 
 Tried to add teleporters... found out I couldn't exactly figure it out. To avoid complications before playtesting, I went in and added some quick ramps that lead from the lower reality to the upper reality. It's rough and a bit cluttered but it serves its purpose. Heck, might end up foregoing teleporters for the ramps because it feels more thematically appropriate in a weird way: players aren't jumping from one reality to the next, instead they're literally taking the initiative to walk the threshold. I dunno, sounds cool to me.
 ![](https://i.imgur.com/oZhfdao.png)
+
+# 3/12/20
+I made a little video walking through my level! Now you get to see the sense of scale I've got and general level pacing at this point in time. Mic sounds like total trash, but that's because nothing is easy in development. Looking forward to some feedback!
+https://youtu.be/b3QBXAflC5w
