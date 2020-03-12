@@ -29,7 +29,7 @@ Greyboxing... mostly done! I have some things I want to go back and touch up, bu
 ![](https://i.imgur.com/xceA4Zi.png)
 ![](https://i.imgur.com/x2qiZJA.png)
 
-#3/11/20
+# 3/11/20
 
 Tried to add teleporters... found out I couldn't exactly figure it out. To avoid complications before playtesting, I went in and added some quick ramps that lead from the lower reality to the upper reality. It's rough and a bit cluttered but it serves its purpose. Heck, might end up foregoing teleporters for the ramps because it feels more thematically appropriate in a weird way: players aren't jumping from one reality to the next, instead they're literally taking the initiative to walk the threshold. I dunno, sounds cool to me.
 ![](https://i.imgur.com/oZhfdao.png)
