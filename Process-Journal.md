@@ -7,7 +7,7 @@ My tentative title for the map is "Layered Reality", and I'm leaning into the ma
 # 3/5/20
 
 I made a general layout sketch of what I envision the level being. I toyed briefly with the idea of having an underground tunnel system in the alien reality, but concluded that might make the level too cluttered and spread out conflict possibilities too much. I removed it and focused solely on creating simple, yet diversified, battlefields. It is tentative, though, so I might change things further down the line...
-[Check it out over here.](https://github.com/Akaiju/Quake_Multiplayer_Map/wiki/2D-Top-Down-Map)
+![](https://camo.githubusercontent.com/3295cee644dcc7829a09e6bd3adc87c9702ac215/68747470733a2f2f692e696d6775722e636f6d2f6f4651306e69392e6a7067)
 
 # 3/8/20
 
