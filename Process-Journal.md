@@ -47,3 +47,12 @@ SO, I'm rectifying these points of contention post-haste. I'm going through and 
 My ideas for the upper area are mostly limited to adding some more cover to break up sight lines and various pick-ups. 
 My intention is to make the shotgun room and upper level/reality places to visit to assist in player performance in the "main" arena, but I'm open to changing that formula.
 Enough talk, let's get to it.
+
+### Part 2?
+I've gone through and rebalanced some level geometry to make it a bit more coherent and concise, as well as added more and more weaponry and pick-ups. Spawn points have been placed in the shotgun room, a sort of trial run to see if that room will get some action once more people are aware of its existence via spawning within it. It could be cut entirely based on alpha feedback. In addition, I've decided to add interactive elements and some cover on the ceilings of the lower level/reality. Players can jump down from the upper platforms and land there, getting another chance for pick ups and some interesting possibilities for height-advantage combat.
+
+I've also stumbled upon something I feel would be an interesting paradigm: just about everyone, at whatever spawn, will have a chance to pick-up the nailgun. This is done for 2 reasons: it opens up the possibilities for ranged engagements much more (given the size of the map) and creates a captivating firefight mood, watching all the nails fly from down low or across the pit. 
+
+One of the interesting challenges with designing a level of this scale with this kind of verticality is predicting where players will be at any and all times and what they could have on them. Admittedly, I'm not the best at foresight into these situations so I'm doing my best to mitigate that by introducing the "nailgun paradigm", wherein everyone has the weapon and it's then on them to work against the opponents by becoming proficient with it and understanding where someone could pop up. Not hard, given how wide the sight lines of the map are, but a challenge nonetheless. I hope.
+
+More to come later tonight.
