@@ -55,4 +55,4 @@ I've also stumbled upon something I feel would be an interesting paradigm: just 
 
 One of the interesting challenges with designing a level of this scale with this kind of verticality is predicting where players will be at any and all times and what they could have on them. Admittedly, I'm not the best at foresight into these situations so I'm doing my best to mitigate that by introducing the "nailgun paradigm", wherein everyone has the weapon and it's then on them to work against the opponents by becoming proficient with it and understanding where someone could pop up. Not hard, given how wide the sight lines of the map are, but a challenge nonetheless. I hope.
 
-More to come later tonight.
+More to come later tonight, where I'll work on spawn timers.
