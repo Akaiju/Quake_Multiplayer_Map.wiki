@@ -37,3 +37,13 @@ Tried to add teleporters... found out I couldn't exactly figure it out. To avoid
 # 3/12/20
 I made a little video walking through my level! Now you get to see the sense of scale I've got and general level pacing at this point in time. Mic sounds like total trash, but that's because nothing is easy in development. Looking forward to some feedback!
 https://youtu.be/b3QBXAflC5w
+
+# 3/18/20
+![](https://i.imgur.com/omu9gl8.png) ![](https://i.imgur.com/ysi8yOH.png)
+I wanted to sit on the player feedback for a bit but _things_ happened and time slipped away from me.
+I set up a form to fill out after a few minutes of FFA deathmatch and got 4 players to give me some responses. The feedback I received wasn't totally unexpected, I knew there would be contention about the upper level (lack of items, cover, open sight lines, etc.) and I knew some players would not see the side room with the super shotgun. The scale, also, drew some attention: it felt really big and sort of made players feel like they were always in the "only place" they could be. 
+I was pacing behind all the players with my laptop out and ready, scribbling down expletives and strategies that seemed to be repeating themselves throughout the course of the game. I had to remind them to be as harsh as need be when giving me feedback, otherwise I won't improve. 
+SO, I'm rectifying these points of contention post-haste. I'm going through and adding items and more things to do on the upper levels, as well as spawn points in the shotgun chamber (if they spawn there and find their way out, they know where it is in relation to the rest of the map). Then, the scale. I'm going to try and make things just a little bit smaller, maybe lower the upper level down a touch and compress the width of the lava room down.
+My ideas for the upper area are mostly limited to adding some more cover to break up sight lines and various pick-ups. 
+My intention is to make the shotgun room and upper level/reality places to visit to assist in player performance in the "main" arena, but I'm open to changing that formula.
+Enough talk, let's get to it.
