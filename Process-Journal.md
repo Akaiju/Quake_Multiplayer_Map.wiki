@@ -48,7 +48,7 @@ My ideas for the upper area are mostly limited to adding some more cover to brea
 My intention is to make the shotgun room and upper level/reality places to visit to assist in player performance in the "main" arena, but I'm open to changing that formula.
 Enough talk, let's get to it.
 
-### Part 2?
+### Part 2
 I've gone through and rebalanced some level geometry to make it a bit more coherent and concise, as well as added more and more weaponry and pick-ups. Spawn points have been placed in the shotgun room, a sort of trial run to see if that room will get some action once more people are aware of its existence via spawning within it. It could be cut entirely based on alpha feedback. In addition, I've decided to add interactive elements and some cover on the ceilings of the lower level/reality. Players can jump down from the upper platforms and land there, getting another chance for pick ups and some interesting possibilities for height-advantage combat.
 
 I've also stumbled upon something I feel would be an interesting paradigm: just about everyone, at whatever spawn, will have a chance to pick-up the nailgun. This is done for 2 reasons: it opens up the possibilities for ranged engagements much more (given the size of the map) and creates a captivating firefight mood, watching all the nails fly from down low or across the pit. 
@@ -56,3 +56,21 @@ I've also stumbled upon something I feel would be an interesting paradigm: just 
 One of the interesting challenges with designing a level of this scale with this kind of verticality is predicting where players will be at any and all times and what they could have on them. Admittedly, I'm not the best at foresight into these situations so I'm doing my best to mitigate that by introducing the "nailgun paradigm", wherein everyone has the weapon and it's then on them to work against the opponents by becoming proficient with it and understanding where someone could pop up. Not hard, given how wide the sight lines of the map are, but a challenge nonetheless. I hope.
 
 More to come later tonight, where I'll work on spawn timers.
+
+
+### Part 3
+I've added weaponry, pick-ups and some new parts of the environment to interact with. Greyboxing textures are beginning to be swapped out with more full textures as a sort of directory for where the full product will go in terms of visuals. Note, I said _beginning to be swapped out_, I haven't replaced all of them because I don't quite know where the full visualization of the map will go just yet. These are just to help me feel out what _would_ look okay here or there. Nothing is final just yet.
+
+All's said and done, though, and now this map actually has things going on and my hope is that it proves to be an entertaining arena sandbox!!
+Here's a look at the some of the updated visuals, some added cover and interactive items!
+
+![](https://i.imgur.com/keogbxs.png)
+![](https://i.imgur.com/xceA4Zi.png)
+
+As you can tell, I've given the upper platforms of the lower level a bit more to do in them, so not a square inch of the map gets wasted. You can also see from these two comparisons that the upper level has had a big facelift. 
+
+![](https://i.imgur.com/R3rsB7d.png)
+![](https://i.imgur.com/U8InDWI.png)
+Some of the purists may draw some confusion from my using of the teleoporter texture as a skybox texture. My goal was to make it feel like looking up and seeing the whole of the cosmos overhead, and the best way to emulate that was with the teleporter texture, because of the way it moves and shimmers like space.
+My goal with textures in general is to provide a clear visual distinction to make it clear to players they are stepping from a cold militaristic world, made of metal and cables and fluorescent lights, to one of rock and stone and fire and brimstone. All placeholder textures in the level right now are simply guides to make that more apparent.
+Note: it takes forever to compile in the GUI. It's weird like that. May investigate.
