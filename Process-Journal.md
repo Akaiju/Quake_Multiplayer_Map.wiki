@@ -74,3 +74,6 @@ As you can tell, I've given the upper platforms of the lower level a bit more to
 Some of the purists may draw some confusion from my using of the teleoporter texture as a skybox texture. My goal was to make it feel like looking up and seeing the whole of the cosmos overhead, and the best way to emulate that was with the teleporter texture, because of the way it moves and shimmers like space.
 My goal with textures in general is to provide a clear visual distinction to make it clear to players they are stepping from a cold militaristic world, made of metal and cables and fluorescent lights, to one of rock and stone and fire and brimstone. All placeholder textures in the level right now are simply guides to make that more apparent.
 Note: it takes forever to compile in the GUI. It's weird like that. May investigate.
+
+### Part 4
+Oh yeah, I added some pillars of lava too. Spilling down from the space above. I think it looked cool. Might touch them up later. 
