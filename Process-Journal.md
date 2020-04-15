@@ -77,3 +77,16 @@ Note: it takes forever to compile in the GUI. It's weird like that. May investig
 
 ### Part 4
 Oh yeah, I added some pillars of lava too. Spilling down from the space above. I think it looked cool. Might touch them up later. 
+
+# 4/10/20
+Had a stroke of brilliance to alter the flow of the level drastically. Originally, there were two ways up to the ramp leading to the upper level, but both of these were on one side of the map and that felt rather clunky and not wholly freeform enough to support strategy of any value on the player's part. So, I simply added one ramp the other half of the level so that both sides had a shot to get up to the upper level. Super simple but it already feels like a tremendous change in level flow.
+
+![](https://i.imgur.com/J6RiXdJ.png)
+
+# 4/15/20
+The texturing and lighting has begun! I feel more confident in texturing it first, which will let me know where lighting problems need addressing. However, I've hit a bit of a problem in the form of compiling times. This level is fairly huge but mechanically simple, and yet it takes upwards of 5 minutes for my computer to compile it properly. Not sure if that's a problem with my machine or the level. Anyway, texturing! 
+
+![](https://i.imgur.com/XGzziJ0.png)
+
+### Part 2
+It's only now that I realize I didn't run playtests of this current iteration. Was going to do so but things happened. That's a big goof on my part.
