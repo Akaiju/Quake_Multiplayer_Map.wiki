@@ -81,6 +81,8 @@ Oh yeah, I added some pillars of lava too. Spilling down from the space above. I
 # 4/10/20
 Had a stroke of brilliance to alter the flow of the level drastically. Originally, there were two ways up to the ramp leading to the upper level, but both of these were on one side of the map and that felt rather clunky and not wholly freeform enough to support strategy of any value on the player's part. So, I simply added one ramp the other half of the level so that both sides had a shot to get up to the upper level. Super simple but it already feels like a tremendous change in level flow.
 
+Additionally, I shaved off the shotgun room in its entirety! It felt like a good idea at first but the playtests didn't reflect my line of thinking. No harm done, and if anything this change helps further balance the level flow.
+
 ![](https://i.imgur.com/J6RiXdJ.png)
 
 # 4/15/20
