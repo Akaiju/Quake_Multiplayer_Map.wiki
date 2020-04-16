@@ -78,10 +78,17 @@ Note: it takes forever to compile in the GUI. It's weird like that. May investig
 ### Part 4
 Oh yeah, I added some pillars of lava too. Spilling down from the space above. I think it looked cool. Might touch them up later. 
 
-# 4/10/20
-Had a stroke of brilliance to alter the flow of the level drastically. Originally, there were two ways up to the ramp leading to the upper level, but both of these were on one side of the map and that felt rather clunky and not wholly freeform enough to support strategy of any value on the player's part. So, I simply added one ramp the other half of the level so that both sides had a shot to get up to the upper level. Super simple but it already feels like a tremendous change in level flow.
+# 3/19/20
 
-Additionally, I shaved off the shotgun room in its entirety! It felt like a good idea at first but the playtests didn't reflect my line of thinking. No harm done, and if anything this change helps further balance the level flow.
+Ran some more QA tests. Responses are pretty much about what I expected, I suppose. It's complex but not to a boring extent, the only areas of contention are the upper level and the shotgun room. So, I shaved off the shotgun room in its entirety! It felt like a good idea at first but the playtests didn't reflect my line of thinking. No harm done, and if anything this change helps further balance the level flow.
+
+![](https://i.imgur.com/YXTKszX.png)
+![](https://i.imgur.com/Gh7RBWG.png)
+
+
+# 4/10/20
+Had a stroke of brilliance to alter the flow of the level drastically. Originally, there were two ways up to the ramp leading to the upper level, but both of these were on one side of the map and that felt rather clunky and not wholly freeform enough to support strategy of any value on the player's part. So, I simply added one ramp the other half of the level so that both sides had a shot to get up to the upper level. Super simple but it already feels like a tremendous change in level flow. I've also begun adding some more complexity to the upper level, with more cover and pillars and blocks to skirt around while running for the super shotgun (that moved up there after the shotgun room was removed) or the lightning gun. Now there are actually things to do there!
+
 
 ![](https://i.imgur.com/J6RiXdJ.png)
 
@@ -92,3 +99,6 @@ The texturing and lighting has begun! I feel more confident in texturing it firs
 
 ### Part 2
 It's only now that I realize I didn't run playtests of this current iteration. Was going to do so but things happened. That's a big goof on my part.
+
+# 4/16/20
+The texturing and lighting is done. Item placement has been edited. I think... it's done. It takes ages to compile as of right now but I'm okay with that. This huge beast is done. In the end, the style of moving between levels changed drastically, the flow of combat underwent a severe alteration, and the geometry underwent more than one change. Looking back at my original layout plan, I don't really know what I was thinking. When I got to actually mapping, the sketch served as more a springboard than a hard blueprint and I found myself ebbing away from its original design. Not drastically but just enough to come away with a more rich experience. I hope.
