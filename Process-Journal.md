@@ -103,3 +103,9 @@ Also changed the ceiling texture to something more traditional.
 
 # 4/16/20
 The texturing and lighting is done. Item placement has been edited. I think... it's done. It takes ages to compile as of right now but I'm okay with that. This huge beast is done. In the end, the style of moving between levels changed drastically, the flow of combat underwent a severe alteration, and the geometry underwent more than one change. Looking back at my original layout plan, I don't really know what I was thinking. When I got to actually mapping, the sketch served as more a springboard than a hard blueprint and I found myself ebbing away from its original design. Not drastically but just enough to come away with a more rich experience. I hope.
+
+With that, I'll close off this journal. Error testing is done, texturing is done, there's nothing more to do. What a ride.
+![](https://i.imgur.com/NuEoV4i.png)
+![](https://i.imgur.com/hYANVL7.png)
+![](https://i.imgur.com/gzSDPtQ.png)
+![](https://i.imgur.com/dETaMse.png)
